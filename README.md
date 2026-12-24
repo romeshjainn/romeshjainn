@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://romesh.online">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1d4ed8,100:06b6d4&text=Romesh%20Jain&fontColor=ffffff&fontSize=64&fontAlignY=36&desc=Full-Stack%20Engineer%20%7C%20Web%2C%20Mobile%20%26%20Automation&descSize=18&descAlignY=58&animation=fadeIn" alt="Romesh Jain, Full-Stack Engineer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1d4ed8,100:06b6d4&text=Romesh%20Jain&fontColor=ffffff&fontSize=64&fontAlignY=36&desc=Full-Stack%20Engineer%20%7C%20Web%2C%20Mobile%20and%20Automation&descSize=18&descAlignY=58&animation=fadeIn" alt="Romesh Jain, Full-Stack Engineer" />
 </a>
 
 <a href="https://romesh.online">
@@ -17,103 +17,92 @@
 
 </div>
 
-## 👋 Hey, I'm Romesh
-
-I'm a full-stack engineer from Delhi, India, with **2.5+ years** of shipping production web and mobile apps: admin dashboards, booking platforms, health-tech and e-commerce.
-
-- 🛠️ **Core stack:** React, Next.js, React Native and Node.js
-- ⚡ **I enjoy:** real-time features, payments, and making data-heavy screens feel fast
-- 🤖 **Exploring now:** RAG pipelines, LLM agents and workflow automation
-- 💼 **Open to opportunities**, remote and international included
-
-## 🚀 Things I've built
-
-<sub>Click a project to expand it.</sub>
-
-<details open>
-<summary><b>⌚ WatchDekho</b>: online watch store, live</summary>
 <br />
-
-A storefront for customers and an admin panel for managing the catalogue, with Razorpay payments. Designed and built solo.
-
-`Next.js` `React` `Razorpay`
-
-**[Visit the store →](https://watchdekho.online/)**
-
-</details>
-
-<details>
-<summary><b>🛎️ SAHEL</b>: on-demand home services for web and mobile</summary>
-<br />
-
-Customers book a service, the nearest available technician is dispatched, and everyone sees live status updates.
-
-- Real-time dispatch over WebSockets
-- One Redux store shape shared by web and mobile, so booking logic is written once
-- Four permission levels, with push notifications targeted by city and role
-
-`Next.js` `React Native` `Node.js` `GraphQL` `Prisma` `MongoDB` `Firebase`
-
-<sub>Client project at DigiMonk</sub>
-
-</details>
-
-<details>
-<summary><b>🩺 PROTOCOL</b>: health diagnostics platform</summary>
-<br />
-
-Results, subscriptions and appointments in one place for patients and clinic staff.
-
-- Dashboards for biomarker scores and trends
-- Stripe billing with idempotent webhooks, so retried events never apply twice
-- Calendly bookings matched to patient records
-
-`Next.js` `Redux` `Node.js` `Prisma` `Stripe`
-
-<sub>Client project at DigiMonk</sub>
-
-</details>
-
-<details>
-<summary><b>📚 LMS App</b>: mobile learning app, shipped in 72 hours</summary>
-<br />
-
-Browse courses, track progress and get AI-powered recommendations, with Face ID / fingerprint sign-in and offline-friendly state.
-
-`React Native` `Expo` `TypeScript` `Redux Toolkit` `OpenAI API`
-
-**[Read the code →](https://github.com/romeshjainn/lms-app)**
-
-</details>
-
-**[See all projects on romesh.online →](https://romesh.online/#projects)**
-
-## 🧰 Toolbox
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,nodejs,express,graphql,prisma,mongodb,postgres,firebase,python,git,figma&perline=8" alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind, Node.js, Express, GraphQL, Prisma, MongoDB, PostgreSQL, Firebase, Python, Git, Figma" />
+<h3>Full-stack engineer from Delhi, India</h3>
 
-</div>
+<p>
+  2.5+ years taking web and mobile apps from first screen to production.<br />
+  I care about clean interfaces, reliable backends and less manual work.
+</p>
 
-## 📈 GitHub activity
+<br />
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <br />
+      <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,materialui,html,css,figma&perline=5" alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind, Material UI, HTML, CSS, Figma" />
+      <h3>Frontend</h3>
+      <p>Fast, responsive interfaces and dashboards that stay smooth with heavy data.</p>
+      <p>
+        <code>Server-side rendering</code>
+        <code>Component libraries</code>
+        <code>Google Maps</code>
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <br />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,graphql,prisma,mongodb,postgres,firebase,vercel&perline=4" alt="Node.js, Express, GraphQL, Prisma, MongoDB, PostgreSQL, Firebase, Vercel" />
+      <h3>Backend</h3>
+      <p>APIs, authentication, payments and real-time updates.</p>
+      <p>
+        <code>REST APIs</code>
+        <code>WebSockets</code>
+        <code>JWT</code>
+        <code>RBAC</code>
+        <code>SSO</code>
+        <code>Stripe</code>
+        <code>Razorpay</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <br />
+      <img src="https://skillicons.dev/icons?i=react,ts,redux,firebase&perline=4" alt="React Native, TypeScript, Redux, Firebase" />
+      <h3>Mobile</h3>
+      <p>React Native apps with live data and offline-friendly state.</p>
+      <p>
+        <code>React Native</code>
+        <code>Expo</code>
+        <code>Capacitor</code>
+        <code>NativeWind</code>
+        <code>Push notifications</code>
+        <code>Biometric sign-in</code>
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <br />
+      <img src="https://skillicons.dev/icons?i=python,nodejs,git,github&perline=4" alt="Python, Node.js, Git, GitHub" />
+      <h3>AI and automation</h3>
+      <p>LLM-powered features, integrations and scripts. Now exploring RAG, agents and n8n.</p>
+      <p>
+        <code>OpenAI API</code>
+        <code>Claude Code</code>
+        <code>Webhooks</code>
+        <code>Salesforce integration</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=romeshjainn&theme=tokyonight" />
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=romeshjainn&theme=default" alt="Romesh's GitHub contributions over the last year" />
 </picture>
 
-</div>
+<br /><br />
 
----
+<h3>💼 Open to opportunities, remote and international included</h3>
 
-<div align="center">
+<a href="https://romesh.online"><img src="https://img.shields.io/badge/Let's_talk-romesh.online-1d4ed8?style=for-the-badge" alt="Let's talk at romesh.online" /></a>
 
-**Got an idea, a role or a messy manual process?**
-
-### [Let's talk → romesh.online](https://romesh.online)
+<br /><br />
 
 <img src="https://komarev.com/ghpvc/?username=romeshjainn&style=flat-square&color=1d4ed8&label=Profile+views" alt="Profile views" />
 
