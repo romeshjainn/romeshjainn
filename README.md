@@ -21,7 +21,7 @@
 
 <div align="center">
 
-<h3>Full-stack engineer from Delhi, India</h3>
+<h3>Full-stack engineer from Hyderabad, India</h3>
 
 <p>
   2.5+ years taking web and mobile apps from first screen to production.<br />
